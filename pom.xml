@@ -12,10 +12,10 @@
     <description>驾校学员预约与成绩管理系统（JavaEE8 / javax.servlet / Tomcat9 / MySQL8）</description>
 
     <properties>
-        <!-- 课程基线：JDK 8/11 + Tomcat9；本机 JDK26 仅用于编译，源码保持 Java 8 兼容写法 -->
+        <!-- 课程基线：JDK 8/11 + Tomcat9；源码保持 Java 8 兼容写法 -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>11</maven.compiler.target>
     </properties>
 
     <dependencies>
